@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg-color: #f4f7f2;
+  --surface-color: #ffffff;
+  --primary-color: #4a6b30;
+  --primary-light: #e6f0db;
+  --primary-hover: #3d5926;
+  --text-main: #1a1c18;
+  --text-secondary: #444741;
+  --border-color: #dce5d5;
+  --error-bg: #ffdad6;
+  --error-text: #ba1a1a;
+
+  --border-radius-lg: 20px;
+  --border-radius-md: 12px;
+  --border-radius-sm: 8px;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  font-family: 'Nunito', sans-serif !important;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+input, textarea, select, button {
+  font-family: 'Nunito', sans-serif !important;
+  font-size: 14px;
+  color: var(--text-main);
+}
+
+* { box-sizing: border-box; }
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background-color: #c0cbb8; border-radius: 8px; border: 2px solid var(--bg-color); }
+::-webkit-scrollbar-thumb:hover { background-color: var(--primary-color); }
+
+input[type="date"] {
+  position: relative;
+  padding: 12px 16px;
+  border-radius: var(--border-radius-sm);
+  border: 1px solid var(--border-color);
+  background-color: var(--surface-color);
+  transition: all 0.2s;
+  cursor: text;
+}
+input[type="date"]:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px var(--primary-light);
+}
+input[type="date"]::-webkit-calendar-picker-indicator {
+  background: transparent;
+  bottom: 0;
+  color: transparent;
+  cursor: pointer;
+  height: auto;
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: auto;
+}
+input[type="date"]::after {
+  content: '📅';
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  font-size: 16px;
+}
